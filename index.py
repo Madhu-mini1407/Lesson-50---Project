@@ -1,0 +1,20 @@
+file = open('ramen.txt','r')
+print(file.read())
+file.close()
+
+file = open('ramen.txt','r')
+print("\n Read in bits and pieces \n")
+print(file.read(11))
+file.close()
+
+file = open('ramen.txt','r')
+print("Reading the begginning line...")
+print(file.readline())
+file.close()
+
+file = open('ramen.txt','r')
+print("Reading many more lines...")
+print(file.readline())
+print(file.readline())
+print(file.readline())
+file.close()
